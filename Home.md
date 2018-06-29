@@ -2,9 +2,9 @@
 
 sed 命令的基本语法如下:
 
-```
+
 sed [option] [address] command filename
-```
+
 
 sed 当中几个常用的命令：
 
